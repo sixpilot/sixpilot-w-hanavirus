@@ -1726,5 +1726,29 @@
     "nationality": null,
     "notes": "Bend, Oregon-based doctor who was aboard the MV Hondius (Andes-strain hantavirus cluster) remains isolated; first reported Oregon-linked case in this outbreak. KTVZ noted concurrently that Washington state had begun monitoring a fourth person.",
     "onboard": true
+  },
+  {
+    "id": "ee5e4b74-e999-4230-a613-67e3079d39d5",
+    "external_id": "news:hantavirus-case-unrelated-cruise-ship-chelan-county-2026-05-16",
+    "country": "United States",
+    "region": "Washington",
+    "lat": 47.4234599,
+    "lng": -120.310349,
+    "onset_date": null,
+    "reported_date": "2026-05-16",
+    "case_count": 1,
+    "deaths": 0,
+    "source": "The Seattle Times",
+    "source_url": "https://www.seattletimes.com/seattle-news/health/hantavirus-case-unrelated-to-cruise-ship-reported-in-chelan-county/",
+    "summary": "Hantavirus case reported in Chelan County, Washington, confirmed unrelated to the MV Hondius cruise ship outbreak.",
+    "raw": null,
+    "created_at": "2026-05-20T12:11:00.000Z",
+    "updated_at": "2026-05-20T12:11:00.000Z",
+    "city": "Chelan County",
+    "status": "suspected",
+    "variant": "unknown",
+    "nationality": null,
+    "notes": "Locally-acquired case; not linked to Andes virus or MV Hondius. Likely Sin Nombre virus exposure via rodent contact in Chelan County.",
+    "onboard": false
   }
 ]

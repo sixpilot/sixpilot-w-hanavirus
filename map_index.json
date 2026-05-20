@@ -430,5 +430,11 @@
     "country": "United States",
     "city": "Bend",
     "summary": "Bend, Oregon physician who served aboard MV Hondius remains in isolation while contacts are monitored."
+  },
+  {
+    "id": "ee5e4b74-e999-4230-a613-67e3079d39d5",
+    "country": "United States",
+    "city": "Chelan County",
+    "summary": "Hantavirus case reported in Chelan County, Washington, confirmed unrelated to the MV Hondius cruise ship outbreak."
   }
 ]
