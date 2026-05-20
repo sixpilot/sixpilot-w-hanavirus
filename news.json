@@ -29,12 +29,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.052Z",
-    "updated_at": "2026-05-20T07:54:11.052Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e36b62ef-4a46-436b-babe-3f8e3931bb24",
@@ -66,12 +67,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.086Z",
-    "updated_at": "2026-05-20T07:54:11.086Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "cbf20218-0567-4a9b-b712-7b73a81f20d7",
@@ -103,12 +105,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.089Z",
-    "updated_at": "2026-05-20T07:54:11.089Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "99b8b565-102a-4344-802f-a4f0be4478dd",
@@ -142,12 +145,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.089Z",
-    "updated_at": "2026-05-20T07:54:11.089Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6ca41fa4-860f-4bb9-9c88-322cf3701a4d",
@@ -179,12 +183,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.089Z",
-    "updated_at": "2026-05-20T07:54:11.089Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "aced4fc8-09fc-43b9-b627-852f68bdaaa8",
@@ -217,12 +222,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.089Z",
-    "updated_at": "2026-05-20T07:54:11.089Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8781eb5a-7e11-45a0-b833-b979ac0d7cf8",
@@ -256,12 +262,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": true,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.089Z",
-    "updated_at": "2026-05-20T07:54:11.089Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "762de1d9-cf3d-469f-9db0-6e07cd1b8695",
@@ -294,12 +301,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e1de5740-ad73-48ad-a62e-4e4783123fa7",
@@ -332,12 +340,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "941f13d8-2b2f-4b6c-93ac-192da2ea11ce",
@@ -373,12 +382,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0b14d4a4-9e16-48d1-a671-887c359a8f6d",
@@ -413,12 +423,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "99e3c5fd-4eac-4f3e-98ca-87f9e084f23b",
@@ -455,12 +466,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e66481bf-c15a-47cd-b90f-677fc42b9593",
@@ -492,12 +504,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "290fd221-6aba-4486-8584-95dd0e3bfe46",
@@ -532,12 +545,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ea91a09a-e2ea-40b3-a119-9931ff81f2cb",
@@ -571,12 +585,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "036bdf7c-f949-4ac2-ab8d-abc7df13797e",
@@ -609,12 +624,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "bc52db4b-4216-4c46-96fb-bf5642360238",
@@ -647,12 +663,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3d75d14f-016b-4059-876a-94ded8e09cd6",
@@ -686,12 +703,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "83e1ef82-09e1-424a-932e-76f3cc461826",
@@ -723,12 +741,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "72f1e84f-838f-4c92-b1ad-0188baf55aa9",
@@ -760,12 +779,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8d2ba4e0-1b54-4398-9904-315131ea9c29",
@@ -798,12 +818,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b913e280-6529-4c5d-a6df-99450308b3a1",
@@ -836,12 +857,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "69d169d5-6aa9-4b4e-9fcf-c3e7638c064e",
@@ -874,12 +896,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "200a6a97-8baa-4c19-860e-01716e4ce077",
@@ -913,12 +936,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0c5d9cbe-eaa4-499c-92e0-61fce39326da",
@@ -951,12 +975,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.090Z",
-    "updated_at": "2026-05-20T07:54:11.090Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "25c2d8d4-91fe-4012-9196-18dcae142961",
@@ -989,12 +1014,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "efdf4929-6aff-41bf-b531-c082bd6fc2bc",
@@ -1027,12 +1053,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f69d5727-9c82-46f1-8e4d-ae85f053f1bf",
@@ -1064,12 +1091,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "169c3867-b7de-44d3-8c2e-884b8b6af3f9",
@@ -1102,12 +1130,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f9e7f91b-d658-4cf4-8041-3d92572715c5",
@@ -1140,12 +1169,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8e13eccc-c689-4b7e-8bf4-21346acbe7ce",
@@ -1178,12 +1208,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "c07aa0bc-38c2-45cc-9593-a32604c3ac7d",
@@ -1216,12 +1247,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "39b94811-ad4e-4f21-be6f-940f6bce559b",
@@ -1258,12 +1290,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "45e02be5-b40d-44ea-a246-d9852ec07d12",
@@ -1295,12 +1328,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "528b7727-4196-47d4-b450-eca29d65e5eb",
@@ -1335,12 +1369,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "d79e4f50-da8c-45e3-9078-d7b9baa99fc0",
@@ -1372,12 +1407,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a15fffcd-5b17-4bea-b47c-ae51ce90b804",
@@ -1415,12 +1451,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a77b94a4-e433-49e0-9f65-107d3d3b10ca",
@@ -1455,12 +1492,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "5902bdb6-8ee9-484e-88f2-b24115167dc9",
@@ -1492,12 +1530,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "175767c1-b34b-4e07-84b1-49bb298ed464",
@@ -1531,12 +1570,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "61ea897b-4500-468b-9200-f2bcffb0f507",
@@ -1569,12 +1609,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ea45bf23-5214-4acb-b68e-85e87904705d",
@@ -1607,12 +1648,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3255ede7-1179-45f0-b1f1-deb6ecdfeff8",
@@ -1644,12 +1686,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ee8f17cc-097a-4fc6-b076-8a883613d75d",
@@ -1686,12 +1729,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "2ba6a6f2-6730-4ce7-8d24-3d2b4efda70b",
@@ -1724,12 +1768,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "cb05d7ab-e9d3-4b77-ae3d-6264a59b2ec4",
@@ -1762,12 +1807,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "9de6a4f2-132c-48ee-91d1-219608690882",
@@ -1800,12 +1846,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "557bcb25-ad4b-4723-9c38-e139773f2d0b",
@@ -1837,12 +1884,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "33257945-5882-4301-aaa7-904487006eb5",
@@ -1876,12 +1924,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "10f2bd13-4612-4d63-9887-238d8f4b6061",
@@ -1913,12 +1962,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "dca3a091-2bd0-4b4b-8f0c-5f1940e4f685",
@@ -1951,12 +2001,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "d1648d4c-1182-41f0-85c8-c7e9821ea65b",
@@ -1989,12 +2040,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "328b6037-75b4-4151-9c55-f7e4b91c42c5",
@@ -2027,12 +2079,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "99b4de15-7350-49a1-a190-743d13cba2ba",
@@ -2067,12 +2120,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "88438452-a087-478e-9e77-eca6ab6e3495",
@@ -2105,12 +2159,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6ab28cc0-defd-49ea-8ca3-20c4b217f96f",
@@ -2143,12 +2198,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6abe024b-b434-4e90-9721-106a6d5243fa",
@@ -2183,12 +2239,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a321ed55-8df5-4945-99f6-c865546f87b5",
@@ -2220,12 +2277,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "da6a062f-3d57-4a93-bb39-8ed1dd2709e3",
@@ -2258,12 +2316,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3e8374e5-37e8-4f49-a85c-160ca5e06e93",
@@ -2295,12 +2354,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ba12e006-d376-491b-a678-2aa9844c72f9",
@@ -2333,12 +2393,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3a525815-b8d1-4a3a-bc59-5e3179e67425",
@@ -2370,12 +2431,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "23967c07-8384-4b0f-bb85-24791a88d7d7",
@@ -2408,12 +2470,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f71a4ec8-583f-4745-9466-dfc4feb49adb",
@@ -2445,12 +2508,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "36de89bf-ca4c-48b6-bc6e-a76d7a9226f8",
@@ -2486,12 +2550,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "4dcf9169-8beb-45ae-b7a9-19a1a41ded03",
@@ -2527,12 +2592,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.091Z",
-    "updated_at": "2026-05-20T07:54:11.091Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "fb16b90c-90a6-4eda-8bce-c194d06690f3",
@@ -2564,12 +2630,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "10cba798-112a-4bca-80dd-999cf25b0f71",
@@ -2601,12 +2668,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "c8842927-42bb-44e1-b4ba-b33c7cc9302d",
@@ -2638,12 +2706,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8800d1a5-5298-4503-a80a-28447893c11a",
@@ -2677,12 +2746,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "dfb9502a-b871-4b68-a468-6351e8fe41b9",
@@ -2715,12 +2785,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f76f5c2b-c55f-448f-8826-77e10b2241de",
@@ -2757,12 +2828,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3c8b0a92-9b6f-4125-ba6f-7031feda043f",
@@ -2795,12 +2867,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "640fbf7c-5e91-4ce6-93e8-46653ae19045",
@@ -2833,12 +2906,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "9097ef35-67d7-4a96-ae68-8eb459f3bc1f",
@@ -2874,12 +2948,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "9a4c8d7c-0e79-4bfc-95d2-5436471553cc",
@@ -2916,12 +2991,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "d6dc5c9c-0c78-48dd-b961-a8cfa76af910",
@@ -2953,12 +3029,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "60a4eeb9-bc19-41a3-8aea-867156e9d4ac",
@@ -2990,12 +3067,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6454e554-9bdd-415b-b5b2-20b479c50ab5",
@@ -3030,12 +3108,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "aa024304-0f5c-4689-bca7-67312b1f90d5",
@@ -3067,12 +3146,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 1,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "5282b25f-b825-4069-84f6-6f8a5d374b2c",
@@ -3109,12 +3189,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "40753634-230a-43ba-bcf4-2fe1ad293d6a",
@@ -3146,12 +3227,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 1,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6ba08544-17f8-4b57-9ffe-59ce2d14ce66",
@@ -3188,12 +3270,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ed7499ea-865c-42ad-9722-1cfeace05bb0",
@@ -3228,12 +3311,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "43c047bd-e8f4-4719-974e-eba54de41214",
@@ -3265,12 +3349,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0c8f3b5d-7365-429b-9ff0-028b1347c059",
@@ -3306,12 +3391,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "fea8da7f-f883-470f-a442-44f2fe5b937a",
@@ -3343,12 +3429,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "669206ee-e94e-4b54-9424-ab2d51ea7606",
@@ -3380,12 +3467,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "2c506923-8b9b-455c-90e6-a7d12d1373cd",
@@ -3419,12 +3507,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6ede3951-4546-4fe3-adbc-c89a63bccb30",
@@ -3459,12 +3548,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "5622530e-dede-4c7d-ac9a-a2fe6665912c",
@@ -3496,12 +3586,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "13c91d20-e497-41e8-8fbf-eaaa45591f77",
@@ -3533,12 +3624,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "630dbf4f-be7c-4ed3-87bf-39e86b1affe4",
@@ -3570,12 +3662,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ae93d3c8-89f9-4cd9-9645-3b4696f72ecd",
@@ -3609,12 +3702,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e91bc9bd-9a90-4221-8c78-5c612246603d",
@@ -3647,12 +3741,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "742ebe6c-bd45-4bda-8a6c-f70d9a5afa6f",
@@ -3684,12 +3779,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "da6c5789-236f-4281-bb0f-e799f2aa52ec",
@@ -3721,12 +3817,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "44ba7730-9b36-485e-a3cd-1068982ce14a",
@@ -3758,12 +3855,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ca890733-346f-4520-8a66-f784e9d2a496",
@@ -3795,12 +3893,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3bba4b2b-bbd0-42b3-99f5-c5c384292a1f",
@@ -3833,12 +3932,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "fcdd2cf8-b8fa-4bd0-a1f5-b164a0576569",
@@ -3871,12 +3971,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "1782c9ec-969f-49b0-a0b3-4b66448f2097",
@@ -3909,12 +4010,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8bc3a171-4db3-43e0-a39c-83f6dc8e7eca",
@@ -3946,12 +4048,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8cef46a0-8d1a-48fa-95d2-613e2a40b721",
@@ -3983,12 +4086,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3075b0ab-2d07-4e58-8824-fa232a6f8dbe",
@@ -4022,12 +4126,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "185d845d-e778-4f3c-9a60-efee6e400955",
@@ -4059,12 +4164,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "dbaa338f-9fad-4268-b62d-e73f09a380eb",
@@ -4101,12 +4207,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "47d6ce50-a45d-4487-a176-53db1b65066c",
@@ -4138,12 +4245,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "289dda94-69f7-431a-83f0-82cfb9eddbf6",
@@ -4179,12 +4287,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b06f3342-e267-4156-9d2c-126037856835",
@@ -4219,12 +4328,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "24324802-838d-4f6c-b0ac-1750417c2d72",
@@ -4256,12 +4366,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a46cfc65-0132-4b58-9198-a211d36f2401",
@@ -4293,12 +4404,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "65636694-5651-48c9-b412-03c4e2576d58",
@@ -4335,12 +4447,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "d44e926f-64da-40c3-ad46-ac90dee98f0b",
@@ -4375,12 +4488,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": false,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.092Z",
-    "updated_at": "2026-05-20T07:54:11.092Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "babe0a2f-4307-42b9-931e-913e09c0d507",
@@ -4421,12 +4535,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "61ee6fbd-3107-4d28-a1a1-449eb057915c",
@@ -4465,12 +4580,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 12,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "dd85a81d-4067-48fd-82e9-3aea133cd200",
@@ -4511,12 +4627,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3ff6b8af-46c0-4322-a2d9-840f027645fd",
@@ -4556,12 +4673,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 10,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "d405a41a-2179-4b87-8b28-284e3099158c",
@@ -4601,12 +4719,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f089b234-55e4-4521-b6f0-8b0d60f59fdb",
@@ -4646,12 +4765,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e55a491c-0e8c-4c82-87c4-58d05cfa1c38",
@@ -4689,12 +4809,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "54e9d9b5-24da-47a2-90bc-fa87ea1603da",
@@ -4732,12 +4853,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "059c0237-3f7c-4ff2-8c4d-6646458c9d99",
@@ -4771,12 +4893,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": "Dobrava-Belgrade virus is a hantavirus species not covered by the project's standard variant enum.",
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "daa69e25-4322-482f-95ea-3afc28496f8e",
@@ -4814,12 +4937,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "2b2f5799-2525-4431-a9f0-39ef6b0467de",
@@ -4856,12 +4980,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e1d718af-534d-41fe-849a-5feaeaa3f12b",
@@ -4898,12 +5023,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 11,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a238445f-429b-4a8d-abd0-1cb76807e25d",
@@ -4937,12 +5063,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 10,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f7f4dd8b-76df-4a2c-ac9c-33e16df1d299",
@@ -4979,12 +5106,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a2f38022-cfd7-48fd-8d38-747dc8a3bd76",
@@ -5023,12 +5151,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "74d02644-d6cc-4c8c-8475-e7728f293d43",
@@ -5067,12 +5196,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 12,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "7bb90d0a-5ac7-480b-bc3c-f9f2cffd3adb",
@@ -5109,12 +5239,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "9ec6089f-925f-416a-8665-af186ccfa00c",
@@ -5153,12 +5284,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b820c6f6-3a5d-4ef9-bcda-f374f7b6a777",
@@ -5192,12 +5324,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0476781b-840f-42b3-85e6-8cf5b9439ffb",
@@ -5231,12 +5364,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "9ebe9b64-26b5-4074-95ba-c9c47c227d3d",
@@ -5271,12 +5405,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "49ee1e58-0c62-45e4-9c3f-0d0f532c0894",
@@ -5315,12 +5450,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "2f43c31d-38f2-4c88-9716-33e368a6aff2",
@@ -5357,12 +5493,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "c0659ecf-b8af-408a-9d35-1c20500ab916",
@@ -5398,12 +5535,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 10,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "fa6ac74e-f37e-4a54-90d6-236511297198",
@@ -5436,12 +5574,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "c8033a6f-1f7e-4d2a-b1c4-65e1827d235b",
@@ -5476,12 +5615,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "7274f1ec-9169-481e-8085-01d0c96fbfae",
@@ -5515,12 +5655,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b6b4127d-aa16-4ad8-bea3-fbe0abda5e40",
@@ -5554,12 +5695,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "93cc0bfb-3bcb-499e-8eef-9470ac133d3c",
@@ -5592,12 +5734,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "14f3c69e-88f3-45e5-a6ce-48ae590a6a26",
@@ -5630,12 +5773,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6a18a9a3-233b-485a-97f5-3d315bf8c533",
@@ -5673,12 +5817,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ac79e185-e60f-45ad-9f9d-dad18f6d27b2",
@@ -5714,12 +5859,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "4a03e749-9cb7-4cd8-94f9-6912878e6615",
@@ -5757,12 +5903,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3aacb16f-5be0-42b6-a031-0ae0e17f1026",
@@ -5803,12 +5950,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "92a8bff4-80eb-44bb-99c9-96b0d0f94c80",
@@ -5844,12 +5992,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0e3619de-3a40-4b74-8754-9bef498fae51",
@@ -5885,12 +6034,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f7c4cf78-c44d-4cd0-94b2-3ed7d7345302",
@@ -5926,12 +6076,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e6a1a5c6-c991-4a2a-9178-f5a53519b8d2",
@@ -5968,12 +6119,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 12,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ac3dac9d-56e1-4d73-9841-cc25b826efcb",
@@ -6010,12 +6162,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 11,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "7e86be85-e39f-43ae-8a33-f3ad230f4aae",
@@ -6049,12 +6202,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "fc270bca-2167-48bd-96ca-79dba1ebbacf",
@@ -6087,12 +6241,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a87403d8-e6de-4b5c-aef1-b237f5f092e8",
@@ -6125,12 +6280,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "75f049f5-0158-41b3-830d-55df6999dfd8",
@@ -6163,12 +6319,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "4f90eccb-e5db-4bdf-8169-fc36f759842e",
@@ -6205,12 +6362,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "576649ba-dd59-4528-9ee3-95dccb575098",
@@ -6248,12 +6406,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0bffeeae-ada4-482d-a8cf-62a6735d3223",
@@ -6290,12 +6449,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e0ae31e5-7664-4ec6-806e-4582b216e491",
@@ -6332,12 +6492,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 11,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ac1ea98f-4e5a-4b35-96d0-8706e8ecc5c4",
@@ -6373,12 +6534,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 10,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "91528b7c-0e54-45ff-af5f-f3311cb97512",
@@ -6414,12 +6576,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "dc832233-ffc6-4869-9d6b-4624f8e97909",
@@ -6453,12 +6616,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "5931b63c-ccbc-4508-a003-ca2f90a427c5",
@@ -6495,12 +6659,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "925f89c0-df33-4d71-bfca-913cd699922d",
@@ -6536,12 +6701,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 10,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "7ca378c3-959b-468c-ad74-0c4a5a68cc43",
@@ -6578,12 +6744,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "146b8824-849a-4b07-94ed-cba9704f549c",
@@ -6618,12 +6785,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "60bf9e40-b8e5-4335-b90c-a59072c414a5",
@@ -6658,12 +6826,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "06ab7157-e8d9-4920-a2dd-d6dd2e310bf8",
@@ -6698,12 +6867,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6ffdbf2e-39f7-47d6-9d26-13c4fe4b9e83",
@@ -6739,12 +6909,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a395a0d3-bfae-42d6-8a10-883c1026cd0e",
@@ -6782,12 +6953,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a0ff948c-d5f7-48d4-8b86-67831533a9ac",
@@ -6823,12 +6995,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8269aa3b-bce4-44b0-90f4-f510fbdc3e5d",
@@ -6863,12 +7036,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "76eed225-25fa-440d-a299-975c4e863fd1",
@@ -6904,12 +7078,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "91368998-bdcd-4225-8fcf-36a7f6ece508",
@@ -6945,12 +7120,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "4d6e8b17-1665-4372-af7a-65c21510b95a",
@@ -6984,12 +7160,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "949bcc46-9cf0-4a8a-ba39-7239965ce285",
@@ -7024,12 +7201,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "1add3b64-b6c2-4bc3-ad30-3daefbed2621",
@@ -7067,12 +7245,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e461f54e-b981-4d1e-b96c-778b8ef633b4",
@@ -7107,12 +7286,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "fb48fb07-fcfb-4071-aca2-15365c788b5d",
@@ -7148,12 +7328,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b526cf6b-9b2c-4891-9ae1-d34bb54a91f3",
@@ -7189,12 +7370,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "eba5694a-1f76-4642-91a5-a0ade59672f1",
@@ -7230,12 +7412,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "37c9d0da-2aea-4f4c-a2ca-9471fa6817fc",
@@ -7272,12 +7455,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "67fc459a-83fd-4d88-8a1e-5393d775f262",
@@ -7310,12 +7494,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "4234ab7c-5179-42aa-902f-96bf56fc3585",
@@ -7349,12 +7534,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "3c2b75ec-2873-44f5-ae29-8cc9a03ba6b1",
@@ -7387,12 +7573,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "17ba2dd7-5fa1-4ee6-97a8-5be2ed953809",
@@ -7426,12 +7613,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e0f71b75-0e6a-44d2-9fbe-932a85ea206c",
@@ -7466,12 +7654,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "9097bfc1-0c22-43b0-8724-e5a578136740",
@@ -7507,12 +7696,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "73bb594c-5c1d-44d6-84e6-706d4c99e0da",
@@ -7544,12 +7734,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 8,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "e71f0c23-a4d4-450c-a5ad-86c3d21aa3bb",
@@ -7581,12 +7772,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b2018dee-59c3-4119-a90a-64dc8cfcdd02",
@@ -7621,12 +7813,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b4d6a07d-ab41-454e-aabb-73874325f84e",
@@ -7664,12 +7857,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "8f86b5ad-3c48-4a11-9fcc-608c68842e14",
@@ -7704,12 +7898,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 3,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "edd1cffd-1a0d-47d9-be11-f992d0ff4207",
@@ -7743,12 +7938,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "6993db58-9eda-4011-89dc-3ea83c91510d",
@@ -7784,12 +7980,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ac1292aa-d6bc-4a9d-8a8d-da6320dad3ae",
@@ -7825,12 +8022,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "cef0e19b-4593-427d-8ad8-e794b466169d",
@@ -7868,12 +8066,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "4b85f787-c3ea-4f26-92ee-893a7c9be1ff",
@@ -7909,12 +8108,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 12,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "88354210-5d3d-4769-b2d4-51d8fbe735af",
@@ -7950,12 +8150,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 13,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "88e57339-361a-498f-a757-7e20653000c0",
@@ -7989,12 +8190,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 10,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a501e0ef-ef3c-4b40-ab7d-668eff49980e",
@@ -8027,12 +8229,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "0296f939-b66c-45ff-bad9-264c57683621",
@@ -8068,12 +8271,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "c8c84a4c-0ee0-4b27-9c85-31fa07841057",
@@ -8107,12 +8311,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "281bc2c3-bf7d-4c67-bf61-a481a2201d79",
@@ -8148,12 +8353,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b9f597b4-aa0e-4ecd-891e-0b72afae9468",
@@ -8187,12 +8393,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "f759411d-4e72-46f8-816b-4dd5c69eb8d6",
@@ -8225,12 +8432,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 7,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "a3aca93b-e501-4014-81aa-449baff29233",
@@ -8266,12 +8474,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 6,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "00f6b9d2-946c-4dc5-9a7f-0d583f4ca815",
@@ -8308,12 +8517,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 5,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "ef782b3b-4d01-44aa-8b1a-28a97d47e799",
@@ -8348,12 +8558,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "b4352a9f-b494-4406-a6d5-a1814cece7bf",
@@ -8389,12 +8600,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 4,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "33d9cd4a-8545-4369-a03f-c00b331117cb",
@@ -8428,12 +8640,13 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 9,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   },
   {
     "id": "5463b64c-42fc-48b5-9099-7b56cd592912",
@@ -8466,11 +8679,12 @@
     "key_quotes": [],
     "related_case_ids": [],
     "contains_misinformation": false,
+    "is_breaking_news": false,
     "reading_time_minutes": 11,
     "llm_generated": true,
     "notes": null,
     "raw": null,
     "created_at": "2026-05-20T07:54:11.313Z",
-    "updated_at": "2026-05-20T07:54:11.313Z"
+    "updated_at": "2026-05-20T08:00:37.724Z"
   }
 ]
