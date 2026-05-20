@@ -1710,5 +1710,775 @@
     "published_date": "2025-04-29",
     "category": "scientific_research",
     "is_breaking_news": false
+  },
+  {
+    "id": "72a1f909-5bab-4877-9ca9-7262029b956b",
+    "title": "Deadly Hantavirus Outbreak on Cruise Ship Sparks Global Health Alert",
+    "source": "SciTechDaily",
+    "published_date": "2026-05-17",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "e47d007f-591c-49b0-97c6-9e51c271b257",
+    "title": "How scientists developed a hantavirus PCR test in a weekend",
+    "source": "Scientific American",
+    "published_date": "2026-05-18",
+    "category": "scientific_research"
+  },
+  {
+    "id": "d05c8219-2795-4cd7-be67-6148c7d0f286",
+    "title": "Andes Virus Outbreak on a Cruise Ship: Current Situation | Hantavirus",
+    "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "671d85c5-a969-4dd4-9aab-8c91d4e630f5",
+    "title": "Outbreak of Andes virus 2026 - Infection, prevention and control measures for patients in healthcare settings",
+    "source": "European Centre for Disease Prevention and Control (ECDC)",
+    "published_date": "2026-05-19",
+    "category": "prevention_education"
+  },
+  {
+    "id": "079633c0-adc5-4438-9f9f-415cbe73bde5",
+    "title": "Zoonotic spillover diseases like hantavirus and ebola are on the rise | The Excerpt",
+    "source": "USA Today",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "ac6e68ad-ad65-4298-a296-7cc4c37ff9be",
+    "title": "The Current Andes Hantavirus Situation in Argentina (May 2026)",
+    "source": "World Health Network",
+    "published_date": "2026-05-14",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "4cc82e19-caff-4f87-9b87-90b20f8f7acd",
+    "title": "Five things to know about hantavirus from a Stanford Medicine expert",
+    "source": "Stanford Medicine",
+    "published_date": "2026-05-13",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "a9dd35e0-7251-4ef8-8e68-84587deb29ce",
+    "title": "Emergency scientific consultation on Andes Virus medical countermeasures (MCM) R&D",
+    "source": "World Health Organization (WHO)",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "23dd3204-2a50-47b9-93be-e961e6c85941",
+    "title": "What counts as 'close contact'? Why the risk of hantavirus transmission is tricky to define",
+    "source": "Live Science",
+    "published_date": "2026-05-16",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "cbeeeddb-d90e-44bb-b9ab-b4e23f772a99",
+    "title": "Andes virus: What nurses need to know",
+    "source": "National Nurses United",
+    "published_date": "2026-05-11",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "a42e97f2-4128-413d-86c0-80d67cd54331",
+    "title": "Andes Hantavirus Strain Could Linger in Human Semen for Nearly 6 Years, and Change Little Over Time",
+    "source": "Discover Magazine",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "8436dca1-6f81-41f6-8b36-390a8d0fbeee",
+    "title": "What the Hantavirus outbreak tells us about preparing for Disease X",
+    "source": "CEPI",
+    "published_date": "2026-05-11",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "52c0739b-19b5-4c7d-9b60-a206bd7d413e",
+    "title": "Andes virus on the MV Hondius cruise ship: what we know about this rare and potentially fatal hantavirus",
+    "source": "Institut Pasteur",
+    "published_date": "2026-05-12",
+    "category": "individual_case"
+  },
+  {
+    "id": "0957cca5-d249-4bd9-9c71-8df7564e21ae",
+    "title": "KDHE Monitoring Individuals with Andes Hantavirus Exposure",
+    "source": "KDHE (.gov)",
+    "published_date": "2026-05-12",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "cc8e3196-4c4b-4d70-b17e-a81067e15d5b",
+    "title": "What doctors know about how the Andes hantavirus spreads",
+    "source": "CNN",
+    "published_date": "2026-05-06",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "417bf912-1ae6-4911-a4de-89d1e4d65b9b",
+    "title": "CDC HAN #00529: 2026 Hantavirus Outbreak: Testing for Potential Infection",
+    "source": "Avian Flu Diary",
+    "published_date": "2026-05-19",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "13f049a6-a594-4929-99d1-0514b35b980c",
+    "title": "Argentines hunting for source of hantavirus outbreak trap rats in southernmost city",
+    "source": "News4JAX",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "1f988c9c-f4d2-43e1-8ed1-d896f6899bd0",
+    "title": "How worried should we be about hantavirus?",
+    "source": "BBC",
+    "published_date": "2026-05-12",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "fd81363e-b882-486f-aaa6-1d590d679b66",
+    "title": "Hantavirus is very different from COVID. Here's why the 'Andes virus' won't cause the next pandemic",
+    "source": "MSN",
+    "published_date": "2026-05-16",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "00ff48a3-7877-4b53-bbe1-b9cbad374f0d",
+    "title": "What science knows about Andes hantavirus and why governments ignore it",
+    "source": "World Socialist Web Site",
+    "published_date": "2026-05-16",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "c592fd60-544b-4a3c-ac5e-9eb29035b5a0",
+    "title": "What is the Andes virus? The hantavirus linked to a cruise ship outbreak is among the deadliest strains",
+    "source": "NBC News",
+    "published_date": "2026-05-07",
+    "category": "general_explainer"
+  },
+  {
+    "id": "758ca19e-8798-4e3d-8d6a-25e383efcfa8",
+    "title": "Could the Hantavirus Cruise Ship Outbreak Lead to a Pandemic? Experts Explain the Risk Level",
+    "source": "TODAY.com",
+    "published_date": "2026-05-12",
+    "category": "general_explainer"
+  },
+  {
+    "id": "7c91df6e-3cda-40bd-9514-1f518bc3c9d2",
+    "title": "Investigators trap rodents in search for source of deadly hantavirus outbreak",
+    "source": "The Independent",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "5ae02b4f-01a5-4ae4-b3d9-3a8475b6fa72",
+    "title": "US health officials order quarantine for 2 passengers from hantavirus-hit cruise ship",
+    "source": "AOL.com",
+    "published_date": "2026-05-20",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "bd06885c-94d9-4840-86b7-93042d7e61fb",
+    "title": "No, Hantavirus Is Not COVID-26 And Other Misinformation Being Spread",
+    "source": "Forbes",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "b690e9ad-ee71-4a99-9b42-ca48b868ebf4",
+    "title": "Washington Health Officials Investigating Two Separate Hantavirus Cases Involving Different Strains",
+    "source": "Living Snoqualmie",
+    "published_date": "2026-05-16",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "542ecff1-6d8d-4d19-9fc3-2ad8e86186f9",
+    "title": "Argentina on the Andes virus on the MV Hondius",
+    "source": "Outbreak News Today",
+    "published_date": "2026-05-06",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e0d21741-737c-43ec-b22b-8a61236ae839",
+    "title": "Andes hantavirus outbreak highlights global spillover and transmission risks",
+    "source": "News-Medical",
+    "published_date": "2026-05-11",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "ed6a9521-9ae2-4922-acbf-36ea27a645ec",
+    "title": "American Hantavirus Patient Ordered to Stay in Quarantine Despite Plans to Leave",
+    "source": "The New York Times",
+    "published_date": "2026-05-19",
+    "category": "individual_case"
+  },
+  {
+    "id": "1d90c55c-66fe-4fd4-8628-fbb177638752",
+    "title": "Argentina’s icy outpost at the end of the world fears the hantavirus will chill tourism",
+    "source": "AP News",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e754bcf8-4bf3-4323-8f64-32244a0a7e05",
+    "title": "U.S. hantavirus response led in part by conspiratorial penile implant specialist",
+    "source": "MS NOW",
+    "published_date": "2026-05-14",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "84cf44c5-ab81-44a3-b674-c4efb71ce2be",
+    "title": "Canadian passenger now presumed positive for hantavirus",
+    "source": "cidrap.umn.edu",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "5a3d757c-df73-43dc-b539-663e662bab31",
+    "title": "Hantavirus-stricken cruise ship docks in the Netherlands for disinfection",
+    "source": "PBS",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "d85a5b92-da33-42cc-89f6-145757827968",
+    "title": "Hantavirus: What You Need to Know About the Virus",
+    "source": "Unric",
+    "published_date": "2026-05-17",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "27559096-c76d-4940-ab81-a0ea85ec8310",
+    "title": "Rodents & Hantavirus",
+    "source": "Jefferson County",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e0ea6850-26ce-44da-8693-c942b59fb0c9",
+    "title": "What we know about hantavirus cases tied to deadly cruise ship outbreak",
+    "source": "CBS News",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "5e425996-ad60-495a-94de-a6a2d8e8a6d9",
+    "title": "Woman says she’s being held against her will after cruise ship hantavirus scare",
+    "source": "Fox News",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "a890c29c-2beb-4395-8d42-6d6f81e46c37",
+    "title": "Colorado Reports Its First Hantavirus Death Since 2024",
+    "source": "Gizmodo",
+    "published_date": "2026-05-20",
+    "category": "individual_case"
+  },
+  {
+    "id": "b15ea33a-e16f-451b-b901-5694db87cd7b",
+    "title": "These are the U.S. states monitoring for hantavirus cases linked to cruise ship at center of outbreak",
+    "source": "Yahoo",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e020b3f0-bd17-46fe-aaff-63eddf3e2f55",
+    "title": "Argentine researchers collect rodents for hantavirus tests",
+    "source": "Phys.org",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "542ef267-b065-4cc6-806c-b734678e40a6",
+    "title": "Hantavirus-hit liner reaches Rotterdam, crew being quarantined and ship disinfected",
+    "source": "Reuters",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "78fec04e-2cda-40de-a59e-92ddfc51dc32",
+    "title": "Hantavirus: Limited systemic risk in the current context",
+    "source": "Scor SE",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "9b3d992a-ef84-4b84-8fdb-74f26a614a6c",
+    "title": "Pfizer furthers pneumococcal efforts, remains ‘comfortable’ taking on emerging threats: vaccine chief",
+    "source": "Fierce Biotech",
+    "published_date": "2026-05-20",
+    "category": "vaccine_treatment"
+  },
+  {
+    "id": "ca83ccb1-f71e-4339-88ea-fc30d75b4383",
+    "title": "American passenger on hantavirus-hit cruise feels 'blindsided,' 'misled' by new quarantine orders",
+    "source": "KSL.com",
+    "published_date": "2026-05-20",
+    "category": "individual_case"
+  },
+  {
+    "id": "7a6f2054-6b0a-4f61-a486-4237705766a1",
+    "title": "Hantavirus countdown: U.S. cruise passengers settle in for 42 days of waiting",
+    "source": "NPR",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "24882296-a057-4e55-8399-37468395ce39",
+    "title": "Hantavirus Death in Colorado Unrelated to Cruise Ship Outbreak, Officials Confirm",
+    "source": "Newsweek",
+    "published_date": "2026-05-18",
+    "category": "individual_case"
+  },
+  {
+    "id": "454ac1fe-c271-4c58-a002-648e223d225a",
+    "title": "Hawaiʻi Health Officials Monitoring Ebola, Hantavirus",
+    "source": "Big Island Video News",
+    "published_date": "2026-05-20",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "42939825-dec5-4e25-bbc3-e45cb0193709",
+    "title": "Interview with state health leader who worked on Colorado's first hantavirus case",
+    "source": "KUSA.com",
+    "published_date": "2026-05-20",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "2e48f944-47b9-410c-9999-ab56dbbd7bb8",
+    "title": "CDC upgrades voluntary hantavirus quarantine order to mandatory: What to know",
+    "source": "firstcoastnews.com",
+    "published_date": "2026-05-20",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "3c495922-b1a4-4bb7-a861-8eb3ab3f67d7",
+    "title": "The hantavirus outbreak is the warning the world needs to improve pandemic preparedness",
+    "source": "The Conversation",
+    "published_date": "2026-05-18",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "465f2177-5372-429a-b94c-a00bdc34d6a9",
+    "title": "2026 Hantavirus Outbreak: The Current Situation",
+    "source": "Drug Topics",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "993b67fd-c3f2-47c1-af30-fb35ca3fe131",
+    "title": "CDC Shares Update on Hantavirus Outbreak in the U.S. After Latest Round of Testing. Here’s What to Know",
+    "source": "People.com",
+    "published_date": "2026-05-15",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "10067e69-c4f7-4ce7-aa55-7923f2f65fa6",
+    "title": "New Mexico's Hantavirus Strain is Different From Cruise Ship Outbreak and Does Not Spread Between People",
+    "source": "UNM HSC Newsroom",
+    "published_date": "2026-05-13",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "69828266-8630-4a04-b9b0-85297e6c354d",
+    "title": "Ebola, Hantavirus outbreaks expose gaps in pandemic preparedness, expert warns",
+    "source": "madhyamamonline.com",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "c93a1887-a57d-493a-854d-8858b2d5a654",
+    "title": "Hantavirus Update: MV Hondius Cruise Operator Says Ship Not The Source Of Outbreak",
+    "source": "NDTV",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "0bcad45b-0457-4c16-abe7-6526f95a439e",
+    "title": "Hantavirus outbreak: Britain gets experimental drug from Japan — what is it? (wait till you hear its COVI",
+    "source": "The Times of India",
+    "published_date": "2026-05-20",
+    "category": "general_explainer"
+  },
+  {
+    "id": "389ac699-28b3-4435-93be-54d9ef3ed972",
+    "title": "WHO Details Its Hantavirus Cruise Outbreak Working Hypothesis",
+    "source": "U.S. News & World Report",
+    "published_date": "2026-05-14",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "a5ee7aaa-b962-48f6-91b1-294bfaf5c3e0",
+    "title": "A rare hantavirus outbreak isn’t the next COVID. Experts still see warning signs",
+    "source": "San Francisco Chronicle",
+    "published_date": "2026-05-16",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "dda12dc5-2e0c-40d4-9c1c-fce669d1a9ab",
+    "title": "2026 Hantavirus Outbreak on Cruise Ship",
+    "source": "Doh.dc.gov",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "747a079e-6b3b-43ea-9a95-751062619f98",
+    "title": "CDC gives update on deadly hantavirus outbreak linked to cruise ship",
+    "source": "Statesman Journal",
+    "published_date": "2026-05-13",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "561a3acc-c24d-4a99-af6c-cf4fab02fa89",
+    "title": "Cruise ship at center of hantavirus outbreak docks in Rotterdam",
+    "source": "Le Monde.fr",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "a902ef9e-36cb-4186-a2ca-09865b979d58",
+    "title": "Map: The states monitoring hantavirus exposures after cruise ship outbreak",
+    "source": "The Hill",
+    "published_date": "2026-05-13",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "1e16b8a5-2a7a-49ab-891c-f638e7b4c28d",
+    "title": "Hantavirus outbreak exposes deep cracks in US public health as experts warn we're not ready",
+    "source": "The Cool Down",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "3efeed83-aeed-4f8e-9263-d10d4c1283b2",
+    "title": "Hantavirus Outbreak Raises Greater Concern about Emergency Preparedness",
+    "source": "Boston University",
+    "published_date": "2026-05-14",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e7a312ea-5fae-4975-b8e4-0712e8192a5a",
+    "title": "Q&A: Epidemiologist from Brown University’s Pandemic Center on the hantavirus outbreak",
+    "source": "Brown University",
+    "published_date": "2026-05-13",
+    "category": "general_explainer"
+  },
+  {
+    "id": "127d11dc-2fe2-4d2a-b3ea-714f70405e2d",
+    "title": "Arkansas health officials monitoring rare hantavirus outbreak linked to cruise ship",
+    "source": "KATV",
+    "published_date": "2026-05-15",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "f112a3d0-d261-4f0a-8aec-d2564a27c378",
+    "title": "Man threatened mass shooting at Walmart if hantavirus outbreak led to lockdown, sheriff says",
+    "source": "Hawaii News Now",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "09a2c70d-062f-423d-8868-d4bf7a27f07d",
+    "title": "The Hantavirus Outbreak Is a Test Case for the U.S. Public Health Response",
+    "source": "KFF",
+    "published_date": "2026-05-12",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "fc28457c-9831-4070-8dff-cc1e96b7681b",
+    "title": "From 'Covid 2.0' to 'crisis actors': How hantavirus myths spread",
+    "source": "RTE.ie",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "4b8b6b3b-0a07-4491-8543-750ce7ccc73e",
+    "title": "Ebola and hantavirus outbreaks sign of our 'dangerous' times: WHO",
+    "source": "Japan Today",
+    "published_date": "2026-05-19",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "41730370-77b8-4f62-969d-c9231b084410",
+    "title": "Presidency reinforces exchange of information on the hantavirus outbreak",
+    "source": "consilium.europa.eu",
+    "published_date": "2026-05-14",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "511974aa-c233-47d5-a714-c58c4810546b",
+    "title": "'We’re working on it': HHS Secretary Robert F. Kennedy Jr. on Ebola, hantavirus response",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "f6aee2d3-5c5d-490e-8c1d-899aa9d06f03",
+    "title": "Live Science: Hantavirus outbreaks could become more likely as virus-carrying rodents expand their range, model finds",
+    "source": "University of Nebraska Medical Center",
+    "published_date": "2026-05-14",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "7cc22b97-040e-48fe-b4d3-bdaabc55629f",
+    "title": "EMA actively monitoring cruise ship Hantavirus outbreak | European Medicines Agency (EMA)",
+    "source": "European Medicines Agency (EMA)",
+    "published_date": "2026-05-12",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "bae256f2-b392-49f9-8908-2cbd14c9e5dd",
+    "title": "Another Brit tourist, 20, is hauled into month-long hantavirus quarantine in Italy despite testing NEGATIVE for rat bug",
+    "source": "the-sun.com",
+    "published_date": "2026-05-19",
+    "category": "individual_case"
+  },
+  {
+    "id": "c655f7c7-1f86-4ae6-b5a0-dc24f94d5a39",
+    "title": "American who was on doomed MV Hondius cruise reveals what it's like under 42-day hantavirus quarantine",
+    "source": "New York Post",
+    "published_date": "2026-05-18",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "ff635698-6e59-48b2-a664-18e96707a5a9",
+    "title": "MV Hondius nears end of voyage after hantavirus ordeal",
+    "source": "DW.com",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "adcb5d87-2120-4d63-94de-374b2a85e4fc",
+    "title": "Hantavirus does not appear to have originated on MV Hondius, line says",
+    "source": "Travel Weekly - Home",
+    "published_date": "2026-05-20",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "8e3a09b9-3883-494d-a77d-ed2b1a74bd25",
+    "title": "Canadian MV Hondius passenger posts 'presumptive positive' hantavirus test after outbreak",
+    "source": "WBFF",
+    "published_date": "2026-05-17",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "d169c484-923c-4e7f-848f-91f47275fa40",
+    "title": "Licensable picture: The cruise ship MV Hondius, which was affected by a hantavirus outbreak, arrives for disinfection at the Port of Rotterdam",
+    "source": "Reuters Connect",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "40f2f140-e70d-4e72-9d3a-4d8a26777939",
+    "title": "From medieval plague ships to hantavirus: How outbreaks at sea helped to shape the international public health system",
+    "source": "Gavi, the Vaccine Alliance",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "ca10367f-a52c-4e23-8d34-584da2deb7bf",
+    "title": "Hantavirus-hit cruise ship MV Hondius arrives in Rotterdam for disinfection",
+    "source": "France 24",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "71ddd550-3347-4a46-8490-e06d1ea41567",
+    "title": "A Scientist’s Close Call with Hantavirus Aboard the M.V. Hondius Cruise",
+    "source": "The New Yorker",
+    "published_date": "2026-05-12",
+    "category": "scientific_research"
+  },
+  {
+    "id": "afeee8b7-194b-4eb8-bf3a-cd2c65e9dd06",
+    "title": "New Hampshire DHHS Issues Statement on MV Hondius Hantavirus Outbreak",
+    "source": "The Rochester Post (.gov)",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "34a5d590-8b18-4e12-8cec-bdba2e866732",
+    "title": "Adult dies of hantavirus in Colorado, case not linked to MV Hondius ship outbreak",
+    "source": "Al Arabiya English",
+    "published_date": "2026-05-18",
+    "category": "individual_case"
+  },
+  {
+    "id": "3f770e2f-1a1e-4582-92df-ee0a33152dbf",
+    "title": "What we know about the hantavirus outbreak",
+    "source": "Johns Hopkins University",
+    "published_date": "2026-05-08",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "330c8090-9a6b-4f2c-acb1-d5a29efc752c",
+    "title": "Demand for cruises appears undimmed despite hantavirus and other onboard outbreaks",
+    "source": "Boston Herald",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e7aa10f9-207c-458d-98ca-897166c171c8",
+    "title": "Canadian national health agency confirms 1 positive hantavirus test",
+    "source": "WWNY",
+    "published_date": "2026-05-17",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "b3da3f85-d0a2-4944-8952-04900a58c1de",
+    "title": "Hantavirus update: MV Hondius docks in Rotterdam as Canada confirms additional case",
+    "source": "itij.com",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "279f670a-eaa2-4a41-8fcf-c38185dbdeec",
+    "title": "MV Hondius hantavirus outbreak: A luxury expedition cruise boom and new world of remote travel risks",
+    "source": "CNBC",
+    "published_date": "2026-05-09",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "da1d5c6a-2f63-48af-9ef0-48952212d8f6",
+    "title": "Evacuated US and French MV Hondius passengers test positive for hantavirus",
+    "source": "The Guardian",
+    "published_date": "2026-05-11",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "98e0d8e3-3ee0-4e71-9272-0bc4997a3df0",
+    "title": "MV Hondius Hantavirus Cruise Crisis Deepens as Rotterdam Activates Emergency Health Protocols for Returning Crew",
+    "source": "Travel And Tour World",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "2bd57f35-b9ef-4f3e-9c12-f80d73b40979",
+    "title": "Should cruise passengers be worried about hantavirus?",
+    "source": "World of Cruising",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "8eccca13-bcd1-4a5f-aed8-4299fb6b102b",
+    "title": "Hantavirus Outbreak Tests Global Health Law Amid WHO Crisis",
+    "source": "Think Global Health",
+    "published_date": "2026-05-13",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "1aefec44-2b25-47ad-859e-60ffb66fa0de",
+    "title": "Bay Area resident exposed to hantavirus aboard MV Hondius cruise ship",
+    "source": "SFGATE",
+    "published_date": "2026-05-10",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "64f5f8ac-6e18-4d34-82c3-92ef0e5afb87",
+    "title": "How was hantavirus transmitted? A visual explanation of the ‘MV Hondius’ outbreak",
+    "source": "EL PAÍS English",
+    "published_date": "2026-05-07",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "7bf5c87a-7eba-4265-8599-c10b57ad6a52",
+    "title": "The MV Hondius hit the headlines after a deadly hantavirus outbreak",
+    "source": "Your Wyoming Link",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "7e7701aa-ab0a-4ab1-85e8-3fcf45945a1a",
+    "title": "MV Hondius arrives at port of Rotterdam; Hantavirus risk \"low\" for world population: WHO",
+    "source": "NL Times",
+    "published_date": "2026-05-18",
+    "category": "public_health_advisory"
+  },
+  {
+    "id": "220463bb-07b5-4c6b-be84-a526de842364",
+    "title": "Hantavirus Outbreak | The 'MV Hondius' Arrives in Rotterdam",
+    "source": "Forbes España",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "554c2b13-6d09-48bf-8172-9023dd3486b7",
+    "title": "Additional cruise passengers exposed to hantavirus transferred from Atlanta to Omaha",
+    "source": "KMTV 3 News Now",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "5d573374-cdf6-4d9a-a2be-714e591e272b",
+    "title": "Inside the Global Effort to Figure Out Where Hantavirus Will Strike Next",
+    "source": "WSJ",
+    "published_date": "2026-05-07",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "43cadb6f-98df-4134-af96-047879a545e4",
+    "title": "Live position of the hantavirus ship en route to the Canary Islands",
+    "source": "Euronews.com",
+    "published_date": "2026-05-08",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "e79b201b-073e-4e56-84bf-aa55e6373dfc",
+    "title": "MV Hondius Docks In Rotterdam After Deadly Hantavirus Ordeal | All Details Here",
+    "source": "Outlook India",
+    "published_date": "2026-05-18",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "659c2ce7-c5b2-4cee-b269-d5b62cb4ee50",
+    "title": "“I could be in this room for 42 days and literally not get to breathe fresh air.” What it’s like quarantining for hantavirus",
+    "source": "Scientific American",
+    "published_date": "2026-05-19",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "d8c55a16-739b-44e7-a0eb-091e89b2cbc1",
+    "title": "2026 Multi-country Hantavirus Cluster Linked to Cruise Ship",
+    "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_date": "2026-05-08",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "3e1a09fc-c05f-4150-ac5f-b77b9537d14b",
+    "title": "Tracking deadly hantavirus outbreak: Cruise ship map, passengers, symptoms",
+    "source": "USA Today",
+    "published_date": "2026-05-06",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "61e20ac6-6250-4ac6-a6db-4c9e46e4534d",
+    "title": "M/V Hondius — Atlantic Odyssey: Tracking the First Andes Hantavirus Outbreak at Sea",
+    "source": "World Health Network",
+    "published_date": "2026-05-15",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "df3b64a3-4137-4585-b1d4-a9cc7454988b",
+    "title": "Andes virus — the only hantavirus that can spread between people — identified as culprit on cruise ship",
+    "source": "Live Science",
+    "published_date": "2026-05-07",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "cfd5754a-715a-42fc-8a1a-c3c30edbf362",
+    "title": "Why Andes virus is trending",
+    "source": "CNN",
+    "published_date": "2026-05-06",
+    "category": "outbreak_update"
+  },
+  {
+    "id": "19b83030-f432-4eba-a6f9-8647b5322f10",
+    "title": "US passengers of hantavirus cruise ship being monitored in Nebraska",
+    "source": "BBC",
+    "published_date": "2026-05-12",
+    "category": "outbreak_update"
   }
 ]
