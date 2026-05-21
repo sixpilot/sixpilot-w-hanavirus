@@ -1750,5 +1750,29 @@
     "nationality": null,
     "notes": "Locally-acquired case; not linked to Andes virus or MV Hondius. Likely Sin Nombre virus exposure via rodent contact in Chelan County.",
     "onboard": false
+  },
+  {
+    "id": "087201de-002e-482a-b660-329ca478e077",
+    "external_id": "news:nd-monitoring-seven-individuals-for-hant-2026-05-20",
+    "country": "United States",
+    "region": "North Dakota",
+    "lat": 47.6201461,
+    "lng": -100.540737,
+    "onset_date": null,
+    "reported_date": "2026-05-20",
+    "case_count": 7,
+    "deaths": 0,
+    "source": "KFYR-TV",
+    "source_url": "https://www.kfyrtv.com/2026/05/20/nd-monitoring-seven-individuals-hantavirus-linked-cruise-ship-risk-public-low/",
+    "summary": "North Dakota monitoring 7 exposure contacts (4 higher-risk, 3 lower-risk) of an MV Hondius traveler; none confirmed positive.",
+    "raw": null,
+    "created_at": "2026-05-21T17:10:30.205Z",
+    "updated_at": "2026-05-21T17:10:30.205Z",
+    "city": null,
+    "status": "monitoring",
+    "variant": "andes",
+    "nationality": null,
+    "notes": "The seven were not cruise passengers themselves; contact with an MV Hondius traveler occurred overseas.",
+    "onboard": false
   }
 ]

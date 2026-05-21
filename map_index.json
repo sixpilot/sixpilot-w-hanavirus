@@ -436,5 +436,11 @@
     "country": "United States",
     "city": "Chelan County",
     "summary": "Hantavirus case reported in Chelan County, Washington, confirmed unrelated to the MV Hondius cruise ship outbreak."
+  },
+  {
+    "id": "087201de-002e-482a-b660-329ca478e077",
+    "country": "United States",
+    "city": null,
+    "summary": "North Dakota monitoring 7 exposure contacts (4 higher-risk, 3 lower-risk) of an MV Hondius traveler; none confirmed positive."
   }
 ]
